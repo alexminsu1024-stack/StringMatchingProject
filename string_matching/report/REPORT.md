@@ -3,8 +3,8 @@
 **Performance Comparison of String Matching Algorithms**
 
 - 과목: 고급알고리즘
-- 학번: 조민수
-- 이름: 2026193027
+- 학번: 2026193027
+- 이름: 조민수
 - GitHub Repository: https://github.com/alexminsu1024-stack/StringMatchingProject
 
 ---
